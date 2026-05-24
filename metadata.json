@@ -1,0 +1,6 @@
+{
+  "name": "TradeFlow Pro",
+  "description": "Professional Mobile Trading Analytics application containing advanced metrics, interactive charts, trade log tracking, notifications, and profile management with a luxury dark theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
